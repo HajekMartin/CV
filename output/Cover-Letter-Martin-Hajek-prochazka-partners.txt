@@ -1,0 +1,7 @@
+Dobrý den, paní Machová,
+
+reaguji na pozici AI Implementation Engineer. V KAMAX vyvíjím podnikové aplikace v C#/.NET a řeším API, databáze i integrace systémů. V rámci AI kurzů pracuji s Pythonem; mé kurzové ukázky zahrnují agenty se smolagents a MCP i finančního asistenta v n8n s PostgreSQL. Při programování používám Codex, znám Claude Code a zkoumám, jak tyto nástroje používat efektivněji. Rád bych tyto znalosti dále rozvíjel při implementaci AI agentů pro konkrétní byznysové úlohy.
+
+S pozdravem
+Martin Hájek
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
