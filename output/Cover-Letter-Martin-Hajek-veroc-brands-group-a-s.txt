@@ -1,7 +1,7 @@
 Dobrý den,
 
-zaujala mě možnost podílet se na vývoji produktů, ve kterých se propojuje software s praktickým využitím AI. V KAMAX vyvíjím interní aplikace v .NET a TypeScriptu s Reactem, pracuji na integracích a samostatně vedu vlastní vývojové projekty. O AI se aktivně zajímám a její využití i práci s agenty rozvíjím v kurzových projektech v Pythonu. Rád bych tyto zkušenosti uplatnil při vývoji vašich produktů a dále se posouval v oblasti AI.
+zaujala mě možnost podílet se na vývoji produktů, ve kterých se propojuje software s praktickým využitím AI. V KAMAX vyvíjím interní aplikace v .NET a TypeScriptu s Reactem, pracuji na integracích a samostatně vedu vlastní vývojové projekty. O AI se aktivně zajímám a její využití i práci s agenty rozvíjím v kurzových projektech v Pythonu. Vedle toho rozvíjím vlastní open source projekt Codex Powerline pro práci s AI při vývoji (https://github.com/powerline-dev). Rád bych tyto zkušenosti uplatnil při vývoji vašich produktů a dále se posouval v oblasti AI.
 
 S pozdravem
 Martin Hájek
-LinkedIn: https://www.linkedin.com/in/hajek-martin
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
