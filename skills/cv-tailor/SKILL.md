@@ -7,6 +7,8 @@ description: Udržuje komplexní hlavní CV, profesní profil a projektové podk
 
 Před obsahovou prací přečti celý [profesní profil](references/professional-profile.md). Obsahuje úplný inventář znalostí, pracovní a akademické zkušenosti, zdroje tvrzení i otevřené otázky. Kontakty načítej z kořenového `info.tex`, včetně GitHubu. Nová přímá potvrzení uživatele mají přednost před historickými CV.
 
+V profesním profilu je také vlastní rozpracovaný open source projekt **Codex Powerline** pod organizací [powerline-dev](https://github.com/powerline-dev). Pro nabídky zaměřené na vývoj, AI nástroje nebo ukázky práce zvaž stručnou zmínku s odkazem. Podrobnosti a hranice tvrzení čti v části „Vlastní open source projekt Codex Powerline“ profesního profilu.
+
 ## Hlavní CV a specializované verze
 
 `main` obsahuje komplexní hlavní CV: profesní profil, zaměstnání a konkrétní činnosti, vzdělání, všechny potvrzené technologické oblasti, AI zaměření, jasně označené základní znalosti a jazyky. Výchozí PDF neobsahuje samostatné portfolio projektů. Je to obsahový základ pro další přihlášky. Udržuj jej ucelený, věcný a profesionální; délku řeš čitelnou sazbou a uspořádáním, ne vynecháním podstatných zkušeností nebo drobným písmem.
@@ -36,9 +38,15 @@ Projektové podklady jsou uložené pro nabídky, které požadují portfolio. V
 - U Smart Shopfloor je AWS doložený jako prostředí aplikace. Potvrzená role se týká přizpůsobení, zavedení používání a MES integrací; nevyvozuj z ní správu cloudové infrastruktury ani vyšší obecnou úroveň AWS.
 - Nepřidávej výsledkové metriky, certifikace, absolvovaná školení ani rozsah odpovědnosti bez podkladu. Pokud je cílový výstup potřebuje, upřesni konkrétní chybějící údaj s uživatelem a pokračuj v podložených částech.
 
+## Kontrola přihlášky a cover letter
+
+Při přípravě přihlášky otevři nabídku a zkus tlačítko „Odpovědět“, „Apply“ nebo obdobný vstup do přihlášky. Prohlédni přihlašovací formulář včetně případného přesměrování na kariérní portál firmy. Zjisti, zda obsahuje pole pro průvodní či motivační dopis, zprávu zaměstnavateli nebo přílohu cover letteru a zda je povinné či volitelné. Jde o prohlídku formuláře bez odeslání přihlášky.
+
+Pokud formulář takové pole obsahuje, automaticky se uživatele zeptej na délku a styl dopisu podle následující části, i když dopis samostatně nezadal. Volby již uvedené pro danou přihlášku využij. Pokud formulář dopis neobsahuje, připrav jej na výslovné požádání. Je-li nabídka neaktuální, formulář za přihlášením nebo technicky nedostupný, sděl konkrétní omezení a netvrď, že jsi ověřil jeho obsah. Při výslovné žádosti o dopis pokračuj podle ní.
+
 ## Cover letter na požádání
 
-Dopis vytvářej na výslovné požádání, samostatně nebo spolu s CV. Před psaním zjisti dvě volby: **délku** a **styl**. Pokud některá chybí, zeptej se na ni; obě chybějící volby nabídni současně a před vytvořením dopisu vyčkej na odpověď. Volbu uvedenou už v aktuálním zadání znovu nepotvrzuj. Zadání „úplně krátký, věcný cover letter“ tedy další otázku nepotřebuje. Tyto volby platí pro daný dopis, nikoli automaticky pro další přihlášky.
+Dopis vytvářej na výslovné požádání nebo po zjištění příslušného pole v přihlášce a získání voleb uživatele, samostatně nebo spolu s CV. Před psaním zjisti dvě volby: **délku** a **styl**. Pokud některá chybí, zeptej se na ni; obě chybějící volby nabídni současně a před vytvořením dopisu vyčkej na odpověď. Volbu uvedenou už v aktuálním zadání znovu nepotvrzuj. Zadání „úplně krátký, věcný cover letter“ tedy další otázku nepotřebuje. Tyto volby platí pro daný dopis, nikoli automaticky pro další přihlášky.
 
 | Délka | Rozsah |
 | --- | --- |
