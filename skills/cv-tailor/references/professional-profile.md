@@ -1,6 +1,6 @@
 # Profesní profil — Martin Hájek
 
-Aktualizováno: 2026-11-19. Výchozí profil poskytnutý uživatelem je datován 2026-11-02. Dne 2026-11-16 uživatel doplnil AI zaměření, GitHub, mezinárodní projekty a koordinaci externího dodavatele. Potvrdil, že nadále pracuje v KAMAX, a pro chronologii odkázal na podrobné údaje v tomto profilu. Dne 2026-11-17 potvrdil znalost principů RAG bez vlastní implementace. Dne 2026-11-19 dodal odkazy na kurzové projekty Hugging Face a Laba a upřesnil Smart Shopfloor, obměnu MES a mezinárodní .NET řešení v KAMAX. Téhož dne doplnil samostatné vedení vývojových projektů, práci v týmech vedených kolegy, řízení vývoje a komunikace s dodavatelem a navrhování používaných technologií pro KAMAX Turnov.
+Aktualizováno: 2026-11-29. Výchozí profil poskytnutý uživatelem je datován 2026-11-02. Dne 2026-11-16 uživatel doplnil AI zaměření, GitHub, mezinárodní projekty a koordinaci externího dodavatele. Potvrdil, že nadále pracuje v KAMAX, a pro chronologii odkázal na podrobné údaje v tomto profilu. Dne 2026-11-17 potvrdil znalost principů RAG bez vlastní implementace. Dne 2026-11-19 dodal odkazy na kurzové projekty Hugging Face a Laba a upřesnil Smart Shopfloor, obměnu MES a mezinárodní .NET řešení v KAMAX. Téhož dne doplnil samostatné vedení vývojových projektů, práci v týmech vedených kolegy, řízení vývoje a komunikace s dodavatelem a navrhování používaných technologií pro KAMAX Turnov.
 
 Tento soubor je zdroj podkladů pro CV Tailor, nikoli hotový životopis. Obsahuje také omezení důkazů a otevřené otázky, které nepatří do finálního CV.
 
@@ -198,6 +198,16 @@ V navazujícím zadání téhož dne uživatel požádal uložit oba kurzy jako 
 - **[Kurz agentů Laba](https://github.com/HajekMartin/agents-course-laba)**, zkontrolovaný commit `25cad79`: projekt `01` obsahuje Python agenta pro Bazoš a Sbazar, smolagents, MCP servery, agentgateway a lokální LLM v Unsloth Studio. Projekt `02` obsahuje finančního asistenta v n8n s PostgreSQL, importy CSV/XLSX/textového PDF a dotazováním nad transakcemi přes nástroje agenta; k dispozici jsou exporty workflow a SQL.
 - Použitelné jako **kurzové ukázky a odkazy na zdrojové kódy**. Neprezentovat je jako komerční AI projekty, produkty s platícími zákazníky nebo nasazení v KAMAX. Počty skutečných uživatelů, dokončení celých kurzů, certifikace ani přesný osobní podíl na jednotlivých částech nebyly potvrzeny. Samotný repozitář nedokládá původní autorství každé části kódu.
 - Přítomnost učebního příkladu RAG nemění uživatelovo přímé hodnocení z 2026-11-17: znalost principů bez vlastní implementace. Vyšší individuální úroveň RAG a rozsah vlastního implementačního podílu případně upřesnit. Nově doložené nástroje uvádět v kontextu kurzových projektů; původní hodnocení YES/BASICS/NO a počty 50 položek se nemění.
+
+## Vlastní open source projekt Codex Powerline — doplnění 2026-11-29
+
+**Zdroj:** přímé vyjádření uživatele 2026-11-29, že jde o jeho vlastní open source projekt, na kterém nyní pracuje, a jím dodaný odkaz https://github.com/powerline-dev. Téhož dne přečteny veřejné README tří repozitářů a metadata GitHub API. README uvádějí Martina Hájka jako autora a správce. Kontrola se týkala dokumentace, aplikace nebyly spouštěny.
+
+- **[Codex Powerline CLI](https://github.com/powerline-dev/codex-powerline-cli)** přidává konfigurovatelný stavový řádek k OpenAI Codex CLI, s tématy, rozvržením a přehledem modelu, kontextu, limitů využití a stavu Gitu. README uvádí návaznost na ccstatusline a přepsání pro Codex. GitHub eviduje TypeScript a licenci MIT.
+- **[Codex Powerline pro VS Code](https://github.com/powerline-dev/codex-powerline-vscode)** integruje terminál Codex Powerline do postranního panelu editoru a sdílí nastavení CLI. GitHub eviduje TypeScript a licenci MIT.
+- **[Codex Powerline pro Visual Studio](https://github.com/powerline-dev/codex-powerline-visualstudio)** integruje terminál do dokovatelného okna Visual Studia. GitHub eviduje C# a licenci MIT.
+- Uvádět jako vlastní rozpracovaný open source projekt a ukázku práce na nástrojích pro vývoj s AI. Konkrétní implementační podíl v jednotlivých částech, výsledkové metriky a rozsah využívání dalšími lidmi nebyly samostatně potvrzeny. Projekt sám o sobě nedokládá komerční AI nasazení ani implementaci modelů či agentního workflow. Původní hodnocení technologií se tím automaticky nemění.
+- Uživatel požádal o nenápadnou zmínku v přihlášce VeRoc. Vhodná stručná formulace podle cílové nabídky je „Vedle toho rozvíjím vlastní open source projekt Codex Powerline pro práci s AI při vývoji.“ Připojit odkaz na organizaci nebo relevantní repozitář.
 
 ## Adaptace na programovací jazyky — přímé vyjádření 2026-11-19
 
