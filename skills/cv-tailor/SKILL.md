@@ -42,11 +42,21 @@ Projektové podklady jsou uložené pro nabídky, které požadují portfolio. V
 
 Při přípravě přihlášky otevři nabídku a zkus tlačítko „Odpovědět“, „Apply“ nebo obdobný vstup do přihlášky. Prohlédni přihlašovací formulář včetně případného přesměrování na kariérní portál firmy. Zjisti, zda obsahuje pole pro průvodní či motivační dopis, zprávu zaměstnavateli nebo přílohu cover letteru a zda je povinné či volitelné. Jde o prohlídku formuláře bez odeslání přihlášky.
 
-Pokud formulář takové pole obsahuje, automaticky se uživatele zeptej na délku a styl dopisu podle následující části, i když dopis samostatně nezadal. Volby již uvedené pro danou přihlášku využij. Pokud formulář dopis neobsahuje, připrav jej na výslovné požádání. Je-li nabídka neaktuální, formulář za přihlášením nebo technicky nedostupný, sděl konkrétní omezení a netvrď, že jsi ověřil jeho obsah. Při výslovné žádosti o dopis pokračuj podle ní.
+Projdi celou dostupnou stránku odeslání přihlášky: pokyny u polí, doplňující otázky, povinná i volitelná pole, požadované přílohy a omezení délky či formátu. Pokud má formulář více kroků, prohlédni dostupné další kroky pouze tehdy, když přechod neodesílá přihlášku ani neukládá osobní údaje. Nepřístupné kroky označ jako neověřené.
+
+Konkrétní požadavky zaměstnavatele na obsah dopisu (například odpověď na otázku, důvod zájmu, odkaz na práci nebo uvedení určité informace) zapracuj přímo do cover letteru, pokud pro ně existuje doložený podklad. Údaje nebo odpovědi požadované v jiném poli připrav samostatně pro toto pole; samotná zmínka v dopisu nenahrazuje samostatnou odpověď či přílohu. Požadované ukázky práce vybírej podle pravidel portfolia, bez automatického přidání portfolia do CV.
+
+Pokud údaj chybí nebo vyžaduje osobní rozhodnutí (například očekávaná mzda, termín nástupu či souhlas), nevymýšlej jej. Při předložení výsledku konkrétně uveď pole nebo požadavek a co potřebuješ doplnit od uživatele; na nezbytné údaje se zeptej a mezitím pokračuj v ostatních podložených částech. Stručně shrň zjištěné zvláštní požadavky a jejich splnění, chybějící podklady i omezení kontroly. Bez ověření netvrď, že formulář další požadavky nemá. Tuto podrobnější kontrolu uživatel požadoval v chatu 2026-12-01.
+
+Pokud formulář takové pole obsahuje, automaticky připrav dopis podle následující části, i když jej uživatel samostatně nezadal. Délku a styl zvol samostatně podle výchozí preference a konkrétní nabídky; rutinně se na ně neptej. Pokud formulář dopis neobsahuje, připrav jej na výslovné požádání. Je-li nabídka neaktuální, formulář za přihlášením nebo technicky nedostupný, sděl konkrétní omezení a netvrď, že jsi ověřil jeho obsah. Při výslovné žádosti o dopis pokračuj podle ní.
 
 ## Cover letter na požádání
 
-Dopis vytvářej na výslovné požádání nebo po zjištění příslušného pole v přihlášce a získání voleb uživatele, samostatně nebo spolu s CV. Před psaním zjisti dvě volby: **délku** a **styl**. Pokud některá chybí, zeptej se na ni; obě chybějící volby nabídni současně a před vytvořením dopisu vyčkej na odpověď. Volbu uvedenou už v aktuálním zadání znovu nepotvrzuj. Zadání „úplně krátký, věcný cover letter“ tedy další otázku nepotřebuje. Tyto volby platí pro daný dopis, nikoli automaticky pro další přihlášky.
+Dopis vytvářej na výslovné požádání nebo po zjištění příslušného pole v přihlášce, samostatně nebo spolu s CV. Výchozí preference pro všechny přihlášky je **úplně krátký, převážně věcný dopis**: nejvýše 5 vět těla, které propojí nejrelevantnější doložené zkušenosti s potřebami pozice. Oslovení, podpis a závěrečný LinkedIn se do limitu nepočítají. Délku a styl vol samostatně bez dotazu uživateli. Výslovné zadání uživatele a konkrétní požadavky nabídky či formuláře na obsah nebo rozsah mají přednost; samotný dojem z firmy není důvodem pro prodloužení dopisu.
+
+Před psaním zvaž zaměření firmy, produkt či poslání, náplň role a tón inzerátu. Pokud z nich plyne konkrétní důvod zájmu, který odpovídá potvrzeným zájmům nebo zkušenostem uživatele, můžeš v rámci krátkého dopisu přidat jednu stručnou motivační větu. Výslovnou otázku zaměstnavatele na motivaci zodpověz přímo. V ostatních případech zachovej čistě věcný text. Styl přizpůsob konkrétním podkladům, nikoli stereotypu o velikosti nebo odvětví firmy; vynech obecnou chválu a domnělé osobní motivace. Volbu stručně vysvětli při předložení hotového dopisu, bez předchozího schvalování.
+
+Tuto trvalou preferenci uživatel výslovně doplnil v chatu 2026-12-01; nahrazuje původní povinné dotazování na délku a styl z 2026-11-16. Následující varianty slouží pro výslovné zadání nebo konkrétní požadavky zaměstnavatele:
 
 | Délka | Rozsah |
 | --- | --- |
@@ -59,17 +69,19 @@ Jiný výslovně zadaný limit má přednost.
 | --- | --- |
 | Motivační | Proč mě zajímá daná role a její zaměření, kam se chci profesně posunout a čím mohu přispět. Motivaci opři o uživatelem uvedené zájmy a doložené zaměření pozice. |
 | Věcný | Konkrétní požadavky nabídky spoj s relevantními, doloženými zkušenostmi a jejich přínosem pro práci. |
-| Kombinovaný | Krátká konkrétní motivace a několik nejrelevantnějších zkušeností. Nabídni jako doporučenou vyváženou variantu. |
+| Kombinovaný | Krátká konkrétní motivace a několik nejrelevantnějších zkušeností. Použij, pokud ji odůvodňuje konkrétní nabídka a potvrzené zájmy uživatele. |
 
 Firmu, pozici a kontext načti z aktuální přihlášky; jazyk přebírej z `application.json`, pokud uživatel nepožádá o jiný. Pro každou délku i styl platí stejná pravidla důkazů jako pro CV. Nezaměňuj zájem o oblast nebo znalost frameworku za pracovní zkušenost. U motivačního stylu nevymýšlej osobní příběh, dlouhodobý vztah k firmě ani její kulturu. Věcný styl může být plynulý text; nemusí mít podobu seznamu.
 
 Na úplný konec **každého** dopisu, za podpis, vždy přidej samostatný řádek `LinkedIn: https://www.linkedin.com/in/<mylinkedin>/`. Hodnotu `mylinkedin` načti z `info.tex`; aktuálně odpovídá profilu `hajek-martin`. V souboru zachovej úplnou URL, v chatu může být klikací. Za tento řádek už nepatří další obsah dopisu.
 
-Hotový text předlož v chatu ke snadnému zkopírování a ulož ve větvi dané přihlášky jako `output/Cover-Letter-Martin-Hajek-<větev>.txt`. PDF připrav, pokud jej uživatel požaduje. Dopis ani volby a odpovědi z chatu nekopíruj do README. Před odevzdáním ověř rozsah, styl, doloženost tvrzení, jazyk a závěrečný LinkedIn. Tato pravidla uživatel doplnil 2026-11-16.
+Hotový text předlož v chatu ke snadnému zkopírování a ulož ve větvi dané přihlášky jako `output/Cover-Letter-Martin-Hajek-<větev>.txt`. PDF připrav, pokud jej uživatel požaduje. Dopis ani volby a odpovědi z chatu nekopíruj do README. Před odevzdáním ověř rozsah, styl, doloženost tvrzení, jazyk a závěrečný LinkedIn. Pravidla odevzdání uživatel doplnil 2026-11-16; výchozí délku a samostatnou volbu stylu upřesnil 2026-12-01.
 
 ## Větev a popis pozice
 
 Novou přihlášku zakládej z aktuální lokální `main`; zachovej rozpracované změny. Použij `python3 scripts/cv.py new --company "Firma" --position "Pozice" --job-url "https://example.com/pozice"`, případně úlohu **CV: Nová přihláška** ve VS Code. Odkaz na inzerát je volitelný. Osobní zadání z chatu slouží k práci s CV a nekopíruje se do README.
+
+Před založením proveď `git fetch --prune origin` a ověř, že lokální `main` obsahuje aktuální `origin/main` i dokončené místní úpravy šablony. Pokud zaostává, aktualizuj ji fast-forwardem v jejím vlastním worktree; rozchod historie vyřeš se zachováním změn před založením přihlášky. Samotný fetch uvnitř `scripts/cv.py new` lokální `main` neaktualizuje. Toto pravidlo platí i při spouštění z jiné větve nebo Orca worktree. Existující přihláška zůstává ve své větvi.
 
 Větev pojmenuj podle firmy, malými písmeny bez diakritiky, s pomlčkami místo mezer. Další přihlášky do stejné firmy čísluj `firma-2`, `firma-3` atd., i při stejné pozici. Úpravy již existující přihlášky zůstávají v její větvi. Pozici nepřidávej do názvu větve.
 
@@ -86,6 +98,8 @@ Uživatelem dodaný portrét je v `assets/images/picture.png`. Hlavní CV použ�
 Osobní GitHub v kontaktech vede na profil uživatele. Odkaz v patičce vede na **repozitář v aktuální větvi**, například `https://github.com/HajekMartin/CV/tree/firma-2`. Nesmí vést přímo na PDF. Generuje jej build skript z Git větve a `origin`.
 
 Po úpravě CV spusť `python3 scripts/cv.py build` nebo výchozí build úlohu ve VS Code. Prohlédni všechny stránky PDF v `output/`, ověř text, diakritiku, přetečení a oba GitHub odkazy. PDF patří do stejné verze jako zdroje a README; `.build/` je dočasná. Odevzdej odkaz na hotové PDF a stručně popiš změny a ověření.
+
+Po dokončení a ověření práce vždy commitni změny patřící k úloze a pushni aktuální větev na `origin`; pro novou větev použij `git push -u origin <větev>`. Zahrň výsledné PDF a případný dopis spolu se zdroji a README, nikoli dočasné soubory nebo nesouvisející změny uživatele. Totéž platí pro dokončenou údržbu šablony a pravidel na `main`. Výslovný pokyn uživatele nepushovat má přednost. Nepoužívej force push, přihlášky neslučuj do `main` a ověř úspěch pushnutí; selhání výslovně oznam. Tento postup uživatel potvrdil v chatu 2026-12-01.
 
 ## Údržba podkladů
 
