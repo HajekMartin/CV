@@ -76,6 +76,14 @@ Vhodná formulace pro CV: „Samostatné vedení vlastních vývojových projekt
 - **Navazující přímé upřesnění 2026-11-19:** na otázku k vedení lidí, mentoringu, hodnocení a pravidelným 1:1 uživatel odpověděl, že se jeho zkušenost týká hlavně projektů a technických řešení. Dosavadní praxi tedy prezentovat především jako vedení projektů a návrh technických řešení; vedení lidí jako motivaci k dalšímu profesnímu posunu.
 - Konkrétní rozsah vedení lidí, velikost týmu, formální přímé podřízení, pravidelné 1:1, hodnocení a mentoring zatím nebyly upřesněny. Neodvozovat z tohoto doplnění formální manažerskou pozici ani konkrétní personální odpovědnosti.
 
+### Zájem o vedoucí role a důvěra ve zvládnutí odpovědnosti — doplnění 2026-12-01
+
+**Zdroj:** přímé zadání uživatele v chatu 2026-12-01 při úpravě pravidel cover letteru po přípravě přihlášky do Mironetu a následné schválení plánu.
+
+- Uživatel chce převzít širší odpovědnost ve vedoucí nebo manažerské roli a věří, že ji zvládne. Jde o potvrzenou motivaci a vlastní přesvědčení, nikoli o doklad dosavadní manažerské praxe nebo objektivní hodnocení vhodnosti pro každou takovou nabídku.
+- Pro dopisy k vedoucím, manažerským a projektově řídicím pozicím preferuje o něco sebevědomější tón: doložené vedení vývojových projektů a koordinaci dodavatele propojit s odhodláním zvládnout širší roli, bez automatického omlouvání za chybějící manažerský titul.
+- Toto doplnění nepotvrzuje přímé podřízené, personální řízení, rozpočty, HR agendu ani nastavování KPI. Dosavadní omezení tvrzení o zkušenostech zůstávají platná; konkrétní otázky zaměstnavatele je třeba zodpovědět podle doložených údajů.
+
 ## Pracovní projekty KAMAX — přímé upřesnění 2026-11-19
 
 **Zdroj:** přímé doplnění uživatele při ukládání projektových podkladů na větvi `main` pro budoucí nabídky vyžadující portfolio. Kontext KAMAX označuje také zkratkou KX; pro cílové závody používá označení TUR. Přesné období jednotlivých projektů, velikost týmu ani výsledkové metriky neuvedl.
