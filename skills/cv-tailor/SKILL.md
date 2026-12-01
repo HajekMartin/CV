@@ -42,11 +42,15 @@ Projektové podklady jsou uložené pro nabídky, které požadují portfolio. V
 
 Při přípravě přihlášky otevři nabídku a zkus tlačítko „Odpovědět“, „Apply“ nebo obdobný vstup do přihlášky. Prohlédni přihlašovací formulář včetně případného přesměrování na kariérní portál firmy. Zjisti, zda obsahuje pole pro průvodní či motivační dopis, zprávu zaměstnavateli nebo přílohu cover letteru a zda je povinné či volitelné. Jde o prohlídku formuláře bez odeslání přihlášky.
 
-Pokud formulář takové pole obsahuje, automaticky se uživatele zeptej na délku a styl dopisu podle následující části, i když dopis samostatně nezadal. Volby již uvedené pro danou přihlášku využij. Pokud formulář dopis neobsahuje, připrav jej na výslovné požádání. Je-li nabídka neaktuální, formulář za přihlášením nebo technicky nedostupný, sděl konkrétní omezení a netvrď, že jsi ověřil jeho obsah. Při výslovné žádosti o dopis pokračuj podle ní.
+Pokud formulář takové pole obsahuje, automaticky připrav dopis podle následující části, i když jej uživatel samostatně nezadal. Délku a styl zvol samostatně podle výchozí preference a konkrétní nabídky; rutinně se na ně neptej. Pokud formulář dopis neobsahuje, připrav jej na výslovné požádání. Je-li nabídka neaktuální, formulář za přihlášením nebo technicky nedostupný, sděl konkrétní omezení a netvrď, že jsi ověřil jeho obsah. Při výslovné žádosti o dopis pokračuj podle ní.
 
 ## Cover letter na požádání
 
-Dopis vytvářej na výslovné požádání nebo po zjištění příslušného pole v přihlášce a získání voleb uživatele, samostatně nebo spolu s CV. Před psaním zjisti dvě volby: **délku** a **styl**. Pokud některá chybí, zeptej se na ni; obě chybějící volby nabídni současně a před vytvořením dopisu vyčkej na odpověď. Volbu uvedenou už v aktuálním zadání znovu nepotvrzuj. Zadání „úplně krátký, věcný cover letter“ tedy další otázku nepotřebuje. Tyto volby platí pro daný dopis, nikoli automaticky pro další přihlášky.
+Dopis vytvářej na výslovné požádání nebo po zjištění příslušného pole v přihlášce, samostatně nebo spolu s CV. Výchozí preference pro všechny přihlášky je **úplně krátký, převážně věcný dopis**: nejvýše 5 vět těla, které propojí nejrelevantnější doložené zkušenosti s potřebami pozice. Oslovení, podpis a závěrečný LinkedIn se do limitu nepočítají. Délku a styl vol samostatně bez dotazu uživateli. Výslovné zadání uživatele a konkrétní požadavky nabídky či formuláře na obsah nebo rozsah mají přednost; samotný dojem z firmy není důvodem pro prodloužení dopisu.
+
+Před psaním zvaž zaměření firmy, produkt či poslání, náplň role a tón inzerátu. Pokud z nich plyne konkrétní důvod zájmu, který odpovídá potvrzeným zájmům nebo zkušenostem uživatele, můžeš v rámci krátkého dopisu přidat jednu stručnou motivační větu. Výslovnou otázku zaměstnavatele na motivaci zodpověz přímo. V ostatních případech zachovej čistě věcný text. Styl přizpůsob konkrétním podkladům, nikoli stereotypu o velikosti nebo odvětví firmy; vynech obecnou chválu a domnělé osobní motivace. Volbu stručně vysvětli při předložení hotového dopisu, bez předchozího schvalování.
+
+Tuto trvalou preferenci uživatel výslovně doplnil v chatu 2026-12-01; nahrazuje původní povinné dotazování na délku a styl z 2026-11-16. Následující varianty slouží pro výslovné zadání nebo konkrétní požadavky zaměstnavatele:
 
 | Délka | Rozsah |
 | --- | --- |
@@ -59,13 +63,13 @@ Jiný výslovně zadaný limit má přednost.
 | --- | --- |
 | Motivační | Proč mě zajímá daná role a její zaměření, kam se chci profesně posunout a čím mohu přispět. Motivaci opři o uživatelem uvedené zájmy a doložené zaměření pozice. |
 | Věcný | Konkrétní požadavky nabídky spoj s relevantními, doloženými zkušenostmi a jejich přínosem pro práci. |
-| Kombinovaný | Krátká konkrétní motivace a několik nejrelevantnějších zkušeností. Nabídni jako doporučenou vyváženou variantu. |
+| Kombinovaný | Krátká konkrétní motivace a několik nejrelevantnějších zkušeností. Použij, pokud ji odůvodňuje konkrétní nabídka a potvrzené zájmy uživatele. |
 
 Firmu, pozici a kontext načti z aktuální přihlášky; jazyk přebírej z `application.json`, pokud uživatel nepožádá o jiný. Pro každou délku i styl platí stejná pravidla důkazů jako pro CV. Nezaměňuj zájem o oblast nebo znalost frameworku za pracovní zkušenost. U motivačního stylu nevymýšlej osobní příběh, dlouhodobý vztah k firmě ani její kulturu. Věcný styl může být plynulý text; nemusí mít podobu seznamu.
 
 Na úplný konec **každého** dopisu, za podpis, vždy přidej samostatný řádek `LinkedIn: https://www.linkedin.com/in/<mylinkedin>/`. Hodnotu `mylinkedin` načti z `info.tex`; aktuálně odpovídá profilu `hajek-martin`. V souboru zachovej úplnou URL, v chatu může být klikací. Za tento řádek už nepatří další obsah dopisu.
 
-Hotový text předlož v chatu ke snadnému zkopírování a ulož ve větvi dané přihlášky jako `output/Cover-Letter-Martin-Hajek-<větev>.txt`. PDF připrav, pokud jej uživatel požaduje. Dopis ani volby a odpovědi z chatu nekopíruj do README. Před odevzdáním ověř rozsah, styl, doloženost tvrzení, jazyk a závěrečný LinkedIn. Tato pravidla uživatel doplnil 2026-11-16.
+Hotový text předlož v chatu ke snadnému zkopírování a ulož ve větvi dané přihlášky jako `output/Cover-Letter-Martin-Hajek-<větev>.txt`. PDF připrav, pokud jej uživatel požaduje. Dopis ani volby a odpovědi z chatu nekopíruj do README. Před odevzdáním ověř rozsah, styl, doloženost tvrzení, jazyk a závěrečný LinkedIn. Pravidla odevzdání uživatel doplnil 2026-11-16; výchozí délku a samostatnou volbu stylu upřesnil 2026-12-01.
 
 ## Větev a popis pozice
 
