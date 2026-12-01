@@ -1,7 +1,38 @@
 {
-  "company": null,
-  "position": null,
-  "branch": "main",
+  "company": "Crocodille ČR",
+  "position": "Zástupce vedoucího IT oddělení v Bageterii Boulevard",
+  "branch": "crocodille-cr",
   "language": "cs",
-  "job_url": null
+  "job_url": "https://www.volnamista.cz/nabidka-prace/zastupce-vedouciho-it-oddeleni-v-bageterii-boulevard/211502325",
+  "job_posting": {
+    "title": "Zástupce vedoucího IT oddělení v Bageterii Boulevard",
+    "company": "Crocodille ČR, spol. s r.o.",
+    "sections": [
+      {
+        "heading": null,
+        "text": "Znáš IT Crowd? Tak už tušíš, do čeho se pouštíš – jen s o něco menší dávkou chaosu a o trochu větší odpovědností.\n\nDo našeho IT týmu hledáme novou posilu, která se postaví po bok IT manažera, v případě potřeby zvládne převzít jeho roli a bude oporou kolegům v každodenním provozu."
+      },
+      {
+        "heading": "Co tě bude čekat?",
+        "text": "- Koordinace IT podpory pro centrálu, výrobní závod i naše pobočky.\n- Dohled nad IT částí při otevírání nových provozoven.\n- Komunikace s dodavateli technologií u nás i v zahraničí.\n- Správa infrastruktury (servery, sítě, technika, operátoři…).\n- Spolupráce na projektech, jako je HA infrastruktura nebo zabezpečení podle NIS2.\n- Role pravé ruky IT manažera a jeho zástupce.\n- Občasné výjezdy do terénu – na pobočky i veletrhy."
+      },
+      {
+        "heading": "Co bys měl/a mít v rukávu?",
+        "text": "- Zkušenost s vedením lidí a schopnost tým podržet i povzbudit.\n- Přehled v IT (AD, DevOps,…).\n- Angličtinu na úrovni, která ti dovolí v klidu zvládat pracovní e-maily i hovory.\n- Řidičský průkaz a chuť občas vyrazit i mimo kancelář.\n- Tah na branku a snahu hledat řešení, ne důvody, proč něco nejde."
+      },
+      {
+        "heading": "Co ti za to nabídneme?",
+        "text": "- Práci na HPP s nástupem ideálně co nejdřív (ale na toho pravého člověka si rádi počkáme).\n- Skvělý tým, bagety v lednici a kávu, která probudí i admina po noční směně.\n- Služební telefon, solidní notebook a Multisport kartu.\n- Parkování přímo v areálu."
+      },
+      {
+        "heading": null,
+        "text": "Zní to jako pozice pro tebe? Pošli nám své CV a ozvi se. Budeme se těšit, až se poznáme!\n\nTyp úvazku: Práce na plný úvazek"
+      },
+      {
+        "heading": "Lokalita pracovního místa",
+        "text": "Poděbradská 206/57, Hloubětín, Praha 9, Praha"
+      }
+    ],
+    "location": "Poděbradská 206/57, Hloubětín, Praha 9, Praha"
+  }
 }
