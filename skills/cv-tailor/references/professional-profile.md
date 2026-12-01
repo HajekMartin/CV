@@ -1,6 +1,6 @@
 # Profesní profil — Martin Hájek
 
-Aktualizováno: 2026-11-29. Výchozí profil poskytnutý uživatelem je datován 2026-11-02. Dne 2026-11-16 uživatel doplnil AI zaměření, GitHub, mezinárodní projekty a koordinaci externího dodavatele. Potvrdil, že nadále pracuje v KAMAX, a pro chronologii odkázal na podrobné údaje v tomto profilu. Dne 2026-11-17 potvrdil znalost principů RAG bez vlastní implementace. Dne 2026-11-19 dodal odkazy na kurzové projekty Hugging Face a Laba a upřesnil Smart Shopfloor, obměnu MES a mezinárodní .NET řešení v KAMAX. Téhož dne doplnil samostatné vedení vývojových projektů, práci v týmech vedených kolegy, řízení vývoje a komunikace s dodavatelem a navrhování používaných technologií pro KAMAX Turnov.
+Aktualizováno: 2026-12-01. Výchozí profil poskytnutý uživatelem je datován 2026-11-02. Dne 2026-11-16 uživatel doplnil AI zaměření, GitHub, mezinárodní projekty a koordinaci externího dodavatele. Potvrdil, že nadále pracuje v KAMAX, a pro chronologii odkázal na podrobné údaje v tomto profilu. Dne 2026-11-17 potvrdil znalost principů RAG bez vlastní implementace. Dne 2026-11-19 dodal odkazy na kurzové projekty Hugging Face a Laba a upřesnil Smart Shopfloor, obměnu MES a mezinárodní .NET řešení v KAMAX. Téhož dne doplnil samostatné vedení vývojových projektů, práci v týmech vedených kolegy, řízení vývoje a komunikace s dodavatelem a navrhování používaných technologií pro KAMAX Turnov.
 
 Tento soubor je zdroj podkladů pro CV Tailor, nikoli hotový životopis. Obsahuje také omezení důkazů a otevřené otázky, které nepatří do finálního CV.
 
@@ -217,15 +217,38 @@ V navazujícím zadání téhož dne uživatel požádal uložit oba kurzy jako 
 - Vnímá, že s podporou AI nástrojů pro kódování má větší význam návrh a kvalita kódu než znalost konkrétní syntaxe; přechod mezi Pythonem a .NET pro něj není zásadní překážkou.
 - Jde o vlastní hodnocení a profesní přístup, nikoli doklad rychlosti zaškolení, stejné hloubky znalostí všech jazyků nebo komerční praxe v Pythonu. Dosavadní úrovně znalostí a studijní či kurzový kontext Pythonu se nemění.
 
+## SAP — přímé doplnění a kontrola LinkedInu 2026-12-01
+
+**Zdroje:** přímé potvrzení uživatele v chatu 2026-12-01 a veřejně indexovaný [LinkedIn profil](https://cz.linkedin.com/in/hajek-martin/en), zkontrolovaný téhož dne. Přímé načtení profilu bylo omezené; seznam dokladů byl dostupný ve výsledku vyhledávání.
+
+- Uživatel potvrdil základní znalost administrace SAP. Konkrétní činnosti, systém, zaměstnavatel ani délka této administrátorské zkušenosti nebyly upřesněny.
+- Uživatel upřesnil, že jde o absolvované kurzy či části vzdělávání na platformě SAP Learning. V CV preferuje pouze stručnou zmínku: „SAP – základní administrace; absolvované kurzy na platformě SAP Learning.“ Jednotlivé doklady do CV nevypisovat.
+- LinkedIn uvádí níže uvedené doklady vydané SAP. Zachovat jejich označení Course Completion / Record of Achievement; neprezentovat je jako profesní kvalifikaci SAP Certified. Je doložen měsíc vydání, nikoli datum expirace nebo samostatné ověření aktuální platnosti.
+
+| Název dokladu podle LinkedInu | Vydáno |
+| --- | --- |
+| Advanced SAPUI5 Development - Course Completion | 04/2026 |
+| Developing UIs with SAPUI5 - Course Completion | 03/2026 |
+| Learning the Basics of SAP Fiori - Course Completion | 03/2026 |
+| Introducing RISE with SAP Methodology for SAP Partners and Customers - Course Completion | 02/2026 |
+| Discovering the Basics of SAP S/4HANA Manufacturing - Record of Achievement | 06/2025 |
+| Exploring Business Processes in SAP S/4HANA Discrete Shopfloor Control - Record of Achievement | 06/2025 |
+| Exploring Planning Processes in SAP IBP - Record of Achievement | 06/2025 |
+| Discovering SAP Business Technology Platform - Record of Achievement | 02/2025 |
+| Learning the Basics of ABAP Programming on SAP BTP - Record of Achievement | 02/2025 |
+| Managing Clean Core for SAP S/4HANA Cloud - Record of Achievement | 02/2025 |
+
+Absolvování kurzů nedokládá pracovní použití SAPUI5, Fiori, ABAP, BTP či dalších uvedených oblastí ani jejich pokročilou znalost. Doplnění je mimo původní dotazník a nemění hodnocení jeho 50 položek.
+
 ## Další údaje z historických podkladů
 
-- Node.js, SSO, SAP, SharePoint, MES, Codex a ChatGPT se objevují v dodaných CV nebo předchozích vyjádřeních. Nejsou samostatně ohodnocené dotazníkem; neodvozovat délku praxe, senioritu, hloubku znalosti ani certifikace. Pokud nabídka vyžaduje přesnou úroveň, upřesnit ji.
+- Node.js, SSO, SAP, SharePoint, MES, Codex a ChatGPT se objevují v dodaných CV nebo předchozích vyjádřeních. Nejsou samostatně ohodnocené dotazníkem; neodvozovat délku praxe, senioritu, hloubku znalosti ani certifikace. Novější upřesnění SAP a absolvovaných kurzů z 2026-12-01 je uvedeno výše. Pokud nabídka vyžaduje přesnější úroveň, upřesnit ji.
 - Obecné NoSQL ze starších CV je doplněno konkrétně potvrzenými znalostmi MongoDB a DynamoDB.
 - Původní `body.tex` uváděl řidičské oprávnění skupiny B a zájmy: posilovna a outdoorové aktivity. Jde o historicky uvedené údaje, bez nového samostatného potvrzení aktuálnosti.
 - Redakční preference z 2026-11-16: fitness a obecné sportovní zájmy vynechat z výchozího profesního CV. Uživatel rovněž označil technologické ikony za nepřehledné; technický přehled má používat jednoduché textové skupiny. Jde o preferenci výstupu, nikoli změnu znalostí nebo pracovní historie.
 - Navazující preference z 2026-11-16: v CV spojit technologie, AI i základní znalosti do jedné sekce členěné podle oblastí. Úroveň BASICS zachovat u příslušných technologií, bez samostatné sekce. Oddělený inventář YES/BASICS/NO v tomto zdrojovém profilu slouží evidenci a zůstává zachován.
 - Další redakční zadání z 2026-11-16: výraznější barevný styl CV. Nejnovější upřesnění portrétu požaduje menší přiblížení, větší fotografii na výšku a zúžení hlavně po stranách, s prostorem kolem hlavy a ramen. Uživatel požaduje název souboru `picture.png`; zdroj je v `assets/images/picture.png`. Konkrétní paleta tmavě modré a tyrkysové je součástí navržené sazby, nikoli samostatný údaj o profesní zkušenosti.
-- Školení vývojáře SAP bylo v původním `body.tex` uvedeno pouze jako plánované. Neuvádět je jako absolvované školení, certifikaci ani doklad SAP vývojářské praxe.
+- Školení vývojáře SAP bylo v původním `body.tex` uvedeno pouze jako plánované. Novější doložené kurzy SAP Learning jsou uvedené v doplnění z 2026-12-01 výše; totožnost s původně plánovaným školením není potvrzena. Neodvozovat SAP vývojářskou praxi.
 - Redakční upřesnění z 2026-11-19: projektové podklady uchovat pro nabídky vyžadující portfolio. Výchozí CV samostatné portfolio neobsahuje; automaticky k němu nepřidávat projektovou přílohu. Podle nabídky lze relevantní projekty vyjmenovat v odpovědi nebo samostatném přehledu.
 
 ## Jazyky
