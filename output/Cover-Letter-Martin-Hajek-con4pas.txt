@@ -1,0 +1,12 @@
+Vážený pane Šebesto,
+
+reaguji na pozici Programátor/vývojář SAP ve společnosti con4PAS.
+V KAMAX vyvíjím podnikové aplikace v C#/.NET s Microsoft SQL Serverem, analyzuji požadavky a podílím se na integracích s MES, SAP a SharePointem.
+Samostatně vedu vlastní vývojové projekty a s IT týmy v Německu spolupracuji v angličtině na vývoji a integraci .NET řešení.
+Mám základní znalost administrace SAP a absolvoval jsem kurzy na platformě SAP Learning; na tyto znalosti a dosavadní vývojovou praxi bych rád navázal při vývoji aplikací v prostředí SAP.
+Nastoupit mohu za dva měsíce, po uplynutí výpovědní lhůty.
+
+S pozdravem
+Martin Hájek
+
+LinkedIn: https://www.linkedin.com/in/hajek-martin/

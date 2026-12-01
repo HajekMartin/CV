@@ -1,7 +1,46 @@
 {
-  "company": null,
-  "position": null,
-  "branch": "main",
+  "company": "con4PAS",
+  "position": "Programátor/vývojář SAP",
+  "branch": "con4pas",
   "language": "cs",
-  "job_url": null
+  "job_url": "https://www.jobs.cz/rpd/2001548963/",
+  "job_posting": {
+    "title": "Programátor/vývojář SAP",
+    "company": "con4PAS, a.s.",
+    "sections": [
+      {
+        "heading": "Úvodní představení",
+        "text": "Patříte k tomu typu lidí, kteří si nedokáží představit monotónní práci v kanceláři? Rádi poznáváte nové fajn lidi? Pohání Vás vize dosahování výjimečných výsledků? Pak je tato práce stvořená pro Vás!\nU nás v con4PAS Vás čeká práce na mnoha zajímavých inovativních projektech u předních českých i mezinárodních společností. Kromě toho nabízíme spoustu prostoru pro tvůrčí přístup a práci ve skvělém kolektivu. Získejte zkušenosti s nejmodernějšími technologiemi na platformě SAP a s jejich nasazením do praxe a přidejte se do týmu inspirativních lidí, kteří jsou špičkou ve svém oboru."
+      },
+      {
+        "heading": "O con4PAS",
+        "text": "Jsme významná česká poradenská společnost, která nabízí řešení na platformě SAP v oblasti péče o zákazníka (SAP C4C, SAP CRM), řízení nákupních procesů (SAP Ariba, S/4HANA), workflow procesů (UNIPROCESS®) a Business Intelligence (SAP BI).\nV České republice a v zahraničí (EU, MENA) působíme od roku 2003, ale zkušenosti s implementací systémů SAP datujeme od roku 1994. Naše dlouholeté zkušenosti pro velké společnosti v různých průmyslových odvětvích, stejně jako úzká spolupráce se společností SAP přispěly k řadě certifikací nasazených řešení.\nJsme první společností ve střední a východní Evropě, která získala certifikát SAP® Recognized Expertise pro řešení SAP Cloud for Customer. To zaručuje jak kvalitní standardy dodávaných služeb, tak i technické know-how prokázané na úspěšně nasazených projektech.\nDodáváme komplexní on-premise i cloudová řešení. Jako jediný SAP partner na českém trhu implementujeme řešení pro multikanálová kontaktní centra. Jsme první autorizovaný SAP partner pro řešení SAP Cloud pro řízení vztahu se zákazníky v cloudu a spolupráci s dodavateli.\nRosteme a hledáme nové kolegy. Čeká Vás práce na zajímavých inovativních projektech u předních českých i mezinárodních společností s prostorem pro samostatnost a tvůrčí přístup. Získáte zkušenosti s nejnovějšími technologiemi a jejich nasazením do praxe a přidáte se do týmu inspirativních lidí, kteří jsou špičkou ve svém oboru. Budete součástí digitální transformace u našich zákazníků."
+      },
+      {
+        "heading": "Náplň práce",
+        "text": "- Analýza, návrh a vývoj aplikací v prostředí SAP (on-premise/cloud).\n- Realizace zákaznických projektů u předních českých i mezinárodních společností."
+      },
+      {
+        "heading": "Požadujeme",
+        "text": "- Praktickou znalost objektově orientovaného programování min. 3 roky.\n- Znalost relačních databází (Microsoft SQL Server, Oracle, DB2).\n- Schopnost pracovat samostatně.\n- Komunikační znalost angličtiny.\n\nPodpůrná kritéria pro zvýhodnění výběru kandidáta:\n- Znalost SAP, ABAP, Fiori, HANA.\n- Znalost XML, XCBL, (x)HTML, Javascript, Java.\n- Zkušenost s technickou a ekonomickou procesní analýzou, evidencí dat.\n- Schopnost samostatné komunikace se zákazníkem."
+      },
+      {
+        "heading": "Nabízíme",
+        "text": "- Hlavní pracovní poměr.\n- Finančního ohodnocení odpovídající zkušenostem a dovednostem kandidáta.\n\nPracovní prostředí:\n- Příjemné a stimulující prostředí, spolupráce s týmem odborníků a přístup k moderním technologiím.\n- Možnost pracovat na různorodých projektech.\n- Příležitost rozvíjet a zdokonalovat své profesní dovednosti.\n- Práci v mezinárodním prostředí s možností využívat aktivně a denně cizí jazyky (AJ).\n- Prostor pro samostatnost a tvůrčí přístup.\n\nProfesní rozvoj:\n- Odborné vzdělávání a školení.\n- Certifikace.\n- Jazykové kurzy.\n\nZaměstnanecké výhody:\n- Příspěvek na penzijní připojištění.\n- Benefit program s příspěvkem.\n- Narozeninový příspěvek.\n- Odměna za doporučení nového člena týmu.\n- Stravenkový paušál.\n- Občerstvení na pracovišti.\n- Možnost částečné práce z domova.\n- Týden dovolené nad rámec zákonné povinnosti.\n- Relax zóna.\n- Firemní akce."
+      },
+      {
+        "heading": "Zaujala Vás tato pozice?",
+        "text": "Zašlete nám:\n- Strukturovaný profesní životopis v češtině.\n- Průvodní dopis, možný termín nástupu.\n\nNabíráme muže i ženy:\nNaše inzeráty jsou v některých případech psány v ženském nebo mužském rodě. Tento postup byl zvolen výhradně proto, aby bylo dosaženo co nejvyšší plynulosti textu. V žádném případě se nevyjadřuje genderově podmíněný nebo diskriminační přístup naší společnosti k uchazečům a uchazečkám o volná pracovní místa."
+      },
+      {
+        "heading": "Benefity",
+        "text": "Vzdělávací kurzy, školení\nStravenky/příspěvek na stravování\nDovolená 5 týdnů\nMožnost občasné práce z domova\nObčerstvení na pracovišti\nPříspěvek na sport/kulturu/volný čas\nMobilní telefon\nIndividuální rozvržení pracovní doby\nFiremní akce\n13. plat\nBonusy/prémie\nNotebook\nPříspěvek na penzijní/životní připojištění"
+      },
+      {
+        "heading": "Informace o pozici",
+        "text": "Společnost\ncon4PAS, a.s.\nNovodvorská 1062/12, Praha – Lhotka\nPožadované vzdělání\nStředoškolské nebo odborné vyučení s maturitou\nPožadované jazyky\nČeština (Výborná), Angličtina (Výborná)\nZařazeno\nIS/IT: Konzultace, analýzy a projektové řízení, IS/IT: Vývoj aplikací a systémů, IS/IT: Správa systémů a HW ,\nIT analytik, IT konzultant, SW architekt, Java vývojář, Programátor, SAP ABAP vývojář\nTyp pracovního poměru\nPráce na plný úvazek\nDélka pracovního poměru\nNa dobu neurčitou\nTyp smluvního vztahu\nPracovní smlouva\nZadavatel\nZaměstnavatel"
+      }
+    ],
+    "location": "Novodvorská 1062/12, Praha – Lhotka"
+  }
 }
