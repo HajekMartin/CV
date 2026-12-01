@@ -1,0 +1,12 @@
+Dear Veeam Hiring Team,
+
+I am applying for the C# Developer (VB for Cloud Infrastructure) position, having previously completed an introductory interview with Veeam for another C# Developer role.
+At KAMAX, I develop enterprise applications in C#/.NET and Microsoft SQL Server, including integrations with manufacturing and business systems.
+My work includes analysing requirements, designing solutions and independently leading development projects, alongside collaborating with IT teams in Germany in English.
+I also adapted an AWS-hosted Smart Shopfloor application for KAMAX Turnov and integrated it with internal MES systems.
+I would welcome the opportunity to bring this application development and integration experience to your cloud data protection team.
+
+Kind regards,
+Martin Hájek
+
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
