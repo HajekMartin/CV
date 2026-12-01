@@ -1,0 +1,7 @@
+Dear Veeam Hiring Team,
+
+I previously completed the initial screening for Veeam’s Middle/Senior C# Developer position. Viktoriia Egorova subsequently informed me that other candidates were in the final interview stage and that my profile could be shared with other teams as new positions opened. I would also like to be considered for the Senior C# Developer for MS365 role. At KAMAX, I develop C#/.NET applications with Microsoft SQL Server, from requirements analysis and solution design through deployment, including integrations with SharePoint and other enterprise systems. I independently lead selected development projects and collaborate in English with IT teams in Germany on .NET solutions and integrations.
+
+Best regards,
+Martin Hájek
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
