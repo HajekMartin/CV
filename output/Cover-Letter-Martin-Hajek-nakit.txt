@@ -1,0 +1,8 @@
+Dobrý den,
+
+reaguji na pozici C#/.NET Tech Lead v NAKIT. V KAMAX vyvíjím podnikové aplikace v C#/.NET s MS SQL Serverem, analyzuji požadavky a navrhuji řešení i používané technologie. Samostatně vedu vlastní vývojové projekty, spolupracuji s IT týmy v Německu a koordinuji externího dodavatele v týdenních sprintech. Zajišťuji také správu GitLabu a CI/CD pipeline a nasazování přes IIS a Docker. Tyto zkušenosti mohu uplatnit při technickém návrhu a koordinaci vývoje vašich projektů.
+
+S pozdravem
+Martin Hájek
+
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
