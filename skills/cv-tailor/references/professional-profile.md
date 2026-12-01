@@ -238,6 +238,10 @@ V navazujícím zadání téhož dne uživatel požádal uložit oba kurzy jako 
 
 ## Otevřené otázky pro budoucí upřesnění
 
+### Kontext přihlášky Veeam — přímé doplnění 2026-12-01
+
+Uživatel při úpravě dopisu pro Senior C# Developer potvrdil, že již absolvoval úvodní pohovor na jinou pozici ve Veeamu. Dodaný e-mail od Viktoriie Egorové označuje předchozí pozici jako C# Developer a zmiňuje možnost sdílet profil s dalšími týmy při otevření nových pozic. Kandidáti ve finální fázi uvedení v e-mailu nejsou potvrzením, že do této fáze postoupil uživatel. Pro aktuální dopis lze odkázat na předchozí úvodní pohovor; nevkládat tento náborový kontext do CV ani README.
+
 - Oddělit pracovní, osobní a studijní použití dalších potvrzených technologií, například Vue.js, Next.js, PostgreSQL, MongoDB a DynamoDB. Kontext Javy a Pythonu byl upřesněn 2026-11-16 výše.
 - Doložit konkrétní projekty, délku používání a odpovědnost u klíčových technologií, až to bude relevantní pro cílovou nabídku.
 - Pokud budoucí podklady změní chronologii, porovnat je s pokynem uživatele z 2026-11-16; současné zaměstnání KAMAX je k tomuto dni potvrzené.
