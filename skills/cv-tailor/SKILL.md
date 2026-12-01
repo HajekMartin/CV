@@ -42,6 +42,12 @@ Projektové podklady jsou uložené pro nabídky, které požadují portfolio. V
 
 Při přípravě přihlášky otevři nabídku a zkus tlačítko „Odpovědět“, „Apply“ nebo obdobný vstup do přihlášky. Prohlédni přihlašovací formulář včetně případného přesměrování na kariérní portál firmy. Zjisti, zda obsahuje pole pro průvodní či motivační dopis, zprávu zaměstnavateli nebo přílohu cover letteru a zda je povinné či volitelné. Jde o prohlídku formuláře bez odeslání přihlášky.
 
+Projdi celou dostupnou stránku odeslání přihlášky: pokyny u polí, doplňující otázky, povinná i volitelná pole, požadované přílohy a omezení délky či formátu. Pokud má formulář více kroků, prohlédni dostupné další kroky pouze tehdy, když přechod neodesílá přihlášku ani neukládá osobní údaje. Nepřístupné kroky označ jako neověřené.
+
+Konkrétní požadavky zaměstnavatele na obsah dopisu (například odpověď na otázku, důvod zájmu, odkaz na práci nebo uvedení určité informace) zapracuj přímo do cover letteru, pokud pro ně existuje doložený podklad. Údaje nebo odpovědi požadované v jiném poli připrav samostatně pro toto pole; samotná zmínka v dopisu nenahrazuje samostatnou odpověď či přílohu. Požadované ukázky práce vybírej podle pravidel portfolia, bez automatického přidání portfolia do CV.
+
+Pokud údaj chybí nebo vyžaduje osobní rozhodnutí (například očekávaná mzda, termín nástupu či souhlas), nevymýšlej jej. Při předložení výsledku konkrétně uveď pole nebo požadavek a co potřebuješ doplnit od uživatele; na nezbytné údaje se zeptej a mezitím pokračuj v ostatních podložených částech. Stručně shrň zjištěné zvláštní požadavky a jejich splnění, chybějící podklady i omezení kontroly. Bez ověření netvrď, že formulář další požadavky nemá. Tuto podrobnější kontrolu uživatel požadoval v chatu 2026-12-01.
+
 Pokud formulář takové pole obsahuje, automaticky připrav dopis podle následující části, i když jej uživatel samostatně nezadal. Délku a styl zvol samostatně podle výchozí preference a konkrétní nabídky; rutinně se na ně neptej. Pokud formulář dopis neobsahuje, připrav jej na výslovné požádání. Je-li nabídka neaktuální, formulář za přihlášením nebo technicky nedostupný, sděl konkrétní omezení a netvrď, že jsi ověřil jeho obsah. Při výslovné žádosti o dopis pokračuj podle ní.
 
 ## Cover letter na požádání
