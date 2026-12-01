@@ -1,6 +1,6 @@
 # Profesní profil — Martin Hájek
 
-Aktualizováno: 2026-11-29. Výchozí profil poskytnutý uživatelem je datován 2026-11-02. Dne 2026-11-16 uživatel doplnil AI zaměření, GitHub, mezinárodní projekty a koordinaci externího dodavatele. Potvrdil, že nadále pracuje v KAMAX, a pro chronologii odkázal na podrobné údaje v tomto profilu. Dne 2026-11-17 potvrdil znalost principů RAG bez vlastní implementace. Dne 2026-11-19 dodal odkazy na kurzové projekty Hugging Face a Laba a upřesnil Smart Shopfloor, obměnu MES a mezinárodní .NET řešení v KAMAX. Téhož dne doplnil samostatné vedení vývojových projektů, práci v týmech vedených kolegy, řízení vývoje a komunikace s dodavatelem a navrhování používaných technologií pro KAMAX Turnov.
+Aktualizováno: 2026-12-01. Výchozí profil poskytnutý uživatelem je datován 2026-11-02. Dne 2026-11-16 uživatel doplnil AI zaměření, GitHub, mezinárodní projekty a koordinaci externího dodavatele. Potvrdil, že nadále pracuje v KAMAX, a pro chronologii odkázal na podrobné údaje v tomto profilu. Dne 2026-11-17 potvrdil znalost principů RAG bez vlastní implementace. Dne 2026-11-19 dodal odkazy na kurzové projekty Hugging Face a Laba a upřesnil Smart Shopfloor, obměnu MES a mezinárodní .NET řešení v KAMAX. Téhož dne doplnil samostatné vedení vývojových projektů, práci v týmech vedených kolegy, řízení vývoje a komunikace s dodavatelem a navrhování používaných technologií pro KAMAX Turnov.
 
 Tento soubor je zdroj podkladů pro CV Tailor, nikoli hotový životopis. Obsahuje také omezení důkazů a otevřené otázky, které nepatří do finálního CV.
 
@@ -246,3 +246,11 @@ V navazujícím zadání téhož dne uživatel požádal uložit oba kurzy jako 
 - Při potřebě přesnějších tvrzení upřesnit hloubku znalosti a konkrétní použití LangChain a LangGraph.
 - Při potřebě podrobnějšího popisu navrhování technologií a dodavatelské spolupráce doplnit rozsah rozhodovacích a schvalovacích pravomocí, tým, průběh předávání a výsledky; při potřebě technické znalosti Ignition oddělit koordinaci projektu od implementace platformy.
 - Pro přesnější projektové přihlášky případně doplnit období a výsledky Smart Shopfloor, obměny MES a mezinárodní .NET aplikace; název a funkční oblast .NET řešení a bližší označení závodů TUR zatím nejsou rozvedené.
+
+## Předchozí kontakt s Veeam — přímé doplnění 2026-12-01
+
+**Zdroj:** přímá zpráva uživatele při přípravě přihlášky na C# Developer (VB for Cloud Infrastructure) a jím vložený e-mail od náborářky Veeam.
+
+- Uživatel již absolvoval úvodní pohovor ve Veeam na jinou pozici C# Developer. Toto doplnění lze použít v průvodním dopise k aktuální přihlášce.
+- Náborářka v dodaném e-mailu uvedla, že jiní kandidáti jsou v závěrečné fázi pohovorů a že při otevření dalších pozic bude moci předat jeho profil jiným týmům.
+- Není potvrzen postup uživatele do dalšího kola, úspěšně absolvované technické hodnocení ani konkrétní příslib dalšího pohovoru. Přesný název a datum dřívější pozice nebyly uvedeny.
