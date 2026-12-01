@@ -1,7 +1,34 @@
 {
-  "company": null,
-  "position": null,
-  "branch": "main",
+  "company": "VZP",
+  "position": "IT projektový/á manažer/ka",
+  "branch": "vzp",
   "language": "cs",
-  "job_url": null
+  "job_url": "https://vzp.jobs.cz/detail-pozice?r=detail&id=2001549362",
+  "job_posting": {
+    "title": "IT PROJEKTOVÝ/Á MANAŽER/KA",
+    "company": "VZP ČR",
+    "sections": [
+      {
+        "heading": null,
+        "text": "Práce na plný úvazek"
+      },
+      {
+        "heading": null,
+        "text": "Máte zájem o řízení IT projektů? Přidejte se k proměně jedné z klíčových institucí českého zdravotnictví. Pro řízení strategických a transformačních projektů napříč organizací hledáme projektovou manažerku/manažera, který v rámci doménově řízené spolupráce business útvarů, odborných týmů, dodavatelů a IT bude koordinovat realizaci změn, které mají skutečný dopad na fungování největší zdravotní pojišťovny v České republice. Vaším úkolem bude zejména řízení projektů od jejich iniciace až po úspěšné dokončení, řízení rozsahu projektů, dohled nad dodržováním časového harmonogramu, řízení rizik, dohled nad kvalitou plnění externích dodavatelů apod."
+      },
+      {
+        "heading": "CO U NÁS BUDETE DĚLAT?",
+        "text": "- řízení a organizace projektů při budování informačního systému VZP ČR\n- každodenní plánování, řízení a kontrola postupu projektů\n- koordinace, organizace a vedení projektových a realizačních (pracovních) týmů, projektových jednání, workshopů a status meetingů\n- příprava a prezentace projektových výstupů vedení společnosti\n- denní kontakt a koordinace spolupráce s business vlastníky, odbornými garanty a uživateli\n- spolupráce při uzavírání kontraktů s dodavateli\n- práce se změnovými požadavky, včetně přípravy zadávacích dokumentací\n- práce v souladu s projektovou metodikou VZP ČR založenou na standardu PRINCE2 a v agilních týmech"
+      },
+      {
+        "heading": "CO OD VÁS OČEKÁVÁME?",
+        "text": "- zkušenost s projektovým řízením, ideálně v oblasti dodávek IT systémů nebo služeb\n- příjemné vystupování a dobré komunikační dovednosti\n- samostatné myšlení, hledání nových cest k řešení problémů\n- ochotu dále se vzdělávat\n- schopnost orientovat se v prostředí informačních systémů velké společnosti\n- znalost MS Project výhodou (MS Office považujeme za samozřejmost)\n- znalost technické angličtiny\n- orientace v procesním řízení a zákonu o veřejných zakázkách výhodou\n- oceníme znalost technické a procesní metodiky (ITIL) a certifikace PRINCE2, IPMA, PMI"
+      },
+      {
+        "heading": "CO VÁM MŮŽEME NABÍDNOUT?",
+        "text": "- práci na inovativních IT projektech v prostředí velké organizace\n- spolupráci se špičkovými IT odborníky a nadšenci\n- širokou škálu zaměstnaneckých benefitů (25 dní dovolené, zdravotní a sociální volno, stravenky, příspěvek na penzijní/životní pojištění nebo DIP a další)\n- 13. mzda a výkonnostní bonus za kvalitně odvedenou práci\n- osobní rozvoj v oboru a rozšíření znalostí a dovedností v mnoha směrech\n- pracoviště v Praze, po zapracování možnost home office\nPozice obsazujeme na dobu určitou jako zástup za mateřskou a rodičovskou dovolenou.\nVZP nedělá rozdíly, a proto je toto místo vhodné pro ženy i muže, stejně tak i pro osoby se zdravotním znevýhodněním.\nPokud Vás nabídka oslovila, zašlete strukturovaný životopis.\nTěšíme se na Vás!"
+      }
+    ],
+    "location": "Orlická 2020/4 , 13000 Praha-Vinohrady"
+  }
 }
