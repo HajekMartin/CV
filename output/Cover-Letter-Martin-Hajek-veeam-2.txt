@@ -1,0 +1,8 @@
+Dear Ms Egorova,
+
+I am applying for the Senior C# Developer position at Veeam with experience developing enterprise applications in C#/.NET and Microsoft SQL Server. At KAMAX, I work from requirements analysis and solution design through implementation and deployment, independently leading my own development projects and contributing to wider team efforts. I also collaborate with IT teams in Germany on .NET development and integrations, using English for professional communication. My knowledge of Clean Architecture/DDD and unit testing with xUnit/NUnit complements this experience and is relevant to the role's focus on product development and architectural decisions.
+
+Kind regards,
+Martin Hájek
+
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
