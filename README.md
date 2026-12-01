@@ -35,7 +35,7 @@ Z terminálu lze stejné otevření spustit pomocí `python3 scripts/cv.py build
    ```
 
    Skript aktualizuje přehled vzdálených větví z `origin`, vybere volné pořadové číslo a vytvoří větev z lokální `main`. Zapíše firmu, pozici, jazyk, větev a případný odkaz do README; metadata uloží do `application.json`. Pro jiný jazyk lze přidat `--language en` nebo `--language de`. Veřejný popis pozice lze doplnit podle nabídky. Osobní prompty, odpovědi z chatu a interní poznámky do README nepatří.
-3. Přizpůsobit hlavní CV v `body.tex` zadání podle [profesního profilu](skills/cv-tailor/references/professional-profile.md) a [skillu cv-tailor](skills/cv-tailor/SKILL.md). Vybrat a seřadit relevantní zkušenosti, případně zkrátit technologický přehled; úplný základ zůstává na `main`.
+3. Před úpravou CV provést [kontrolu duplicit a uložení inzerátu](skills/cv-tailor/references/application-workflow.md). Do `application.json` doplnit `job_posting` s původním zněním nabídky a porovnat ostatní místní i vzdálené přihlášky stejné firmy včetně jejich README. Při duplicitě nebo nevyřešené nejistotě zastavit, oznámit důvody a větev nepushovat. Po vyloučení duplicity přizpůsobit hlavní CV v `body.tex` zadání podle [profesního profilu](skills/cv-tailor/references/professional-profile.md) a [skillu cv-tailor](skills/cv-tailor/SKILL.md). Vybrat a seřadit relevantní zkušenosti, případně zkrátit technologický přehled; úplný základ zůstává na `main`.
 4. Zkompilovat CV:
 
    ```sh
@@ -43,6 +43,7 @@ Z terminálu lze stejné otevření spustit pomocí `python3 scripts/cv.py build
    ```
 
 5. Zkontrolovat PDF, text, diakritiku a odkaz v patičce. Výstup pojmenovaný `output/CV-Martin-Hajek-<vetev>.pdf` patří do stejné větve jako zdroje a README.
+6. Znovu prověřit nově vzniklé přihlášky kvůli duplicitám. Dokončenou a ověřenou práci commitnout a teprve na konci pushnout příslušnou větev na `origin`.
 
 Skript pro novou přihlášku potřebuje čistý pracovní strom a uloženou šablonu na `main`. Při práci v jiné přihlášce se její obsah nepřenáší do nové větve. Při aktualizaci existující přihlášky stačí upravit její soubory a znovu spustit `build`.
 
@@ -77,7 +78,7 @@ Volitelná sazba je v [portfolio.tex](portfolio.tex); výchozí `body.tex` ji ne
 | `assets/images/picture.png` | Zdroj portrétu; do barevné hlavičky se vkládá obdélníkový výřez na výšku |
 | `body.tex` | Na `main` komplexní CV; ve firemní větvi obsah přizpůsobený přihlášce |
 | `portfolio.tex` | Volitelný podklad pracovních a kurzových projektů; není načítaný výchozím CV |
-| `application.json` | Firma, pozice, větev a jazyk této verze |
+| `application.json` | Firma, pozice, větev, jazyk, odkaz a v přihláškách původní znění nabídky v `job_posting` |
 | `README.md` | Na `main` popis šablony; v přihlášce veřejný popis pozice a základní údaje |
 | `templates/application-readme.md` | Předloha README pro nové přihlášky |
 | `scripts/cv.py` | Zakládání přihlášek a kompilace PDF |

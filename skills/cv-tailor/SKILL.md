@@ -7,6 +7,8 @@ description: Udržuje komplexní hlavní CV, profesní profil a projektové podk
 
 Před obsahovou prací přečti celý [profesní profil](references/professional-profile.md). Obsahuje úplný inventář znalostí, pracovní a akademické zkušenosti, zdroje tvrzení i otevřené otázky. Kontakty načítej z kořenového `info.tex`, včetně GitHubu. Nová přímá potvrzení uživatele mají přednost před historickými CV.
 
+Při každé nové přihlášce před úpravou CV přečti a dodržuj celý [postup přihlášky, kontroly duplicit a uložení inzerátu](references/application-workflow.md). Lokální větev může vzniknout před kontrolou. Porovnej obsah nového inzerátu s ostatními přihláškami stejné firmy podle `application.json` i README; při duplicitě nebo nevyřešené nejistotě zastav a oznam důvody, bez pushnutí. Původní znění nabídky ukládej do `application.json` jako `job_posting` podle uvedeného formátu, bez vlastního výkladu nebo domýšlení.
+
 V profesním profilu je také vlastní rozpracovaný open source projekt **Codex Powerline** pod organizací [powerline-dev](https://github.com/powerline-dev). Pro nabídky zaměřené na vývoj, AI nástroje nebo ukázky práce zvaž stručnou zmínku s odkazem. Podrobnosti a hranice tvrzení čti v části „Vlastní open source projekt Codex Powerline“ profesního profilu.
 
 ## Hlavní CV a specializované verze
@@ -83,7 +85,7 @@ Novou přihlášku zakládej z aktuální lokální `main`; zachovej rozpracovan
 
 Před založením proveď `git fetch --prune origin` a ověř, že lokální `main` obsahuje aktuální `origin/main` i dokončené místní úpravy šablony. Pokud zaostává, aktualizuj ji fast-forwardem v jejím vlastním worktree; rozchod historie vyřeš se zachováním změn před založením přihlášky. Samotný fetch uvnitř `scripts/cv.py new` lokální `main` neaktualizuje. Toto pravidlo platí i při spouštění z jiné větve nebo Orca worktree. Existující přihláška zůstává ve své větvi.
 
-Větev pojmenuj podle firmy, malými písmeny bez diakritiky, s pomlčkami místo mezer. Další přihlášky do stejné firmy čísluj `firma-2`, `firma-3` atd., i při stejné pozici. Úpravy již existující přihlášky zůstávají v její větvi. Pozici nepřidávej do názvu větve.
+Větev pojmenuj podle firmy, malými písmeny bez diakritiky, s pomlčkami místo mezer. Další přihlášky do stejné firmy čísluj `firma-2`, `firma-3` atd., i při stejném názvu pozice. Lokální větev může vzniknout před kontrolou; před tvorbou CV ale musí projít obsahovým porovnáním podle postupu výše. Číslování samo duplicitu neodhaluje. Úpravy již existující přihlášky zůstávají v její větvi; nalezení duplicity nové přihlášky však není pokynem k úpravě původní. Pozici nepřidávej do názvu větve.
 
 README dané větve obsahuje veřejný popis pozice, odkaz na nabídku a základní údaje: firmu, pozici, jazyk CV, větev a odkaz na PDF. Neuváděj osobní prompt, citace z chatu, doplňující odpovědi ani interní poznámky o kandidátovi nebo tvorbě CV. `application.json` musí odpovídat skutečné větvi a jazyku verze.
 
@@ -99,7 +101,7 @@ Osobní GitHub v kontaktech vede na profil uživatele. Odkaz v patičce vede na 
 
 Po úpravě CV spusť `python3 scripts/cv.py build` nebo výchozí build úlohu ve VS Code. Prohlédni všechny stránky PDF v `output/`, ověř text, diakritiku, přetečení a oba GitHub odkazy. PDF patří do stejné verze jako zdroje a README; `.build/` je dočasná. Odevzdej odkaz na hotové PDF a stručně popiš změny a ověření.
 
-Po dokončení a ověření práce vždy commitni změny patřící k úloze a pushni aktuální větev na `origin`; pro novou větev použij `git push -u origin <větev>`. Zahrň výsledné PDF a případný dopis spolu se zdroji a README, nikoli dočasné soubory nebo nesouvisející změny uživatele. Totéž platí pro dokončenou údržbu šablony a pravidel na `main`. Výslovný pokyn uživatele nepushovat má přednost. Nepoužívej force push, přihlášky neslučuj do `main` a ověř úspěch pushnutí; selhání výslovně oznam. Tento postup uživatel potvrdil v chatu 2026-12-01.
+Push prováděj až na konci dokončené a ověřené práce. Potom vždy commitni změny patřící k úloze a pushni aktuální větev na `origin`; pro novou větev použij `git push -u origin <větev>`. Zastavení kvůli duplicitě, nejistotě nebo chybějícím podkladům není dokončená přihláška a nepushuje se. Zahrň výsledné PDF a případný dopis spolu se zdroji, `application.json` s převzatým inzerátem a README, nikoli dočasné soubory nebo nesouvisející změny uživatele. Totéž platí pro dokončenou údržbu šablony a pravidel na `main`. Výslovný pokyn uživatele nepushovat má přednost. Nepoužívej force push, přihlášky neslučuj do `main` a ověř úspěch pushnutí; selhání výslovně oznam. Tento postup uživatel potvrdil v chatu 2026-12-01.
 
 ## Údržba podkladů
 
