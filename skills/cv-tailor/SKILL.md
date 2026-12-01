@@ -75,6 +75,8 @@ Hotový text předlož v chatu ke snadnému zkopírování a ulož ve větvi dan
 
 Novou přihlášku zakládej z aktuální lokální `main`; zachovej rozpracované změny. Použij `python3 scripts/cv.py new --company "Firma" --position "Pozice" --job-url "https://example.com/pozice"`, případně úlohu **CV: Nová přihláška** ve VS Code. Odkaz na inzerát je volitelný. Osobní zadání z chatu slouží k práci s CV a nekopíruje se do README.
 
+Před založením proveď `git fetch --prune origin` a ověř, že lokální `main` obsahuje aktuální `origin/main` i dokončené místní úpravy šablony. Pokud zaostává, aktualizuj ji fast-forwardem v jejím vlastním worktree; rozchod historie vyřeš se zachováním změn před založením přihlášky. Samotný fetch uvnitř `scripts/cv.py new` lokální `main` neaktualizuje. Toto pravidlo platí i při spouštění z jiné větve nebo Orca worktree. Existující přihláška zůstává ve své větvi.
+
 Větev pojmenuj podle firmy, malými písmeny bez diakritiky, s pomlčkami místo mezer. Další přihlášky do stejné firmy čísluj `firma-2`, `firma-3` atd., i při stejné pozici. Úpravy již existující přihlášky zůstávají v její větvi. Pozici nepřidávej do názvu větve.
 
 README dané větve obsahuje veřejný popis pozice, odkaz na nabídku a základní údaje: firmu, pozici, jazyk CV, větev a odkaz na PDF. Neuváděj osobní prompt, citace z chatu, doplňující odpovědi ani interní poznámky o kandidátovi nebo tvorbě CV. `application.json` musí odpovídat skutečné větvi a jazyku verze.
@@ -90,6 +92,8 @@ Uživatelem dodaný portrét je v `assets/images/picture.png`. Hlavní CV použ�
 Osobní GitHub v kontaktech vede na profil uživatele. Odkaz v patičce vede na **repozitář v aktuální větvi**, například `https://github.com/HajekMartin/CV/tree/firma-2`. Nesmí vést přímo na PDF. Generuje jej build skript z Git větve a `origin`.
 
 Po úpravě CV spusť `python3 scripts/cv.py build` nebo výchozí build úlohu ve VS Code. Prohlédni všechny stránky PDF v `output/`, ověř text, diakritiku, přetečení a oba GitHub odkazy. PDF patří do stejné verze jako zdroje a README; `.build/` je dočasná. Odevzdej odkaz na hotové PDF a stručně popiš změny a ověření.
+
+Po dokončení a ověření práce vždy commitni změny patřící k úloze a pushni aktuální větev na `origin`; pro novou větev použij `git push -u origin <větev>`. Zahrň výsledné PDF a případný dopis spolu se zdroji a README, nikoli dočasné soubory nebo nesouvisející změny uživatele. Totéž platí pro dokončenou údržbu šablony a pravidel na `main`. Výslovný pokyn uživatele nepushovat má přednost. Nepoužívej force push, přihlášky neslučuj do `main` a ověř úspěch pushnutí; selhání výslovně oznam. Tento postup uživatel potvrdil v chatu 2026-12-01.
 
 ## Údržba podkladů
 
