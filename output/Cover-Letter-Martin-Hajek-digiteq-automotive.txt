@@ -1,0 +1,7 @@
+Dear Ms Andres,
+
+I am applying for the AI Engineer – NLP & Generative AI position at Digiteq Automotive. At KAMAX, I develop C#/.NET applications with SQL Server, React and Angular, integrate manufacturing systems and collaborate with international teams in English. My AI knowledge includes LLM APIs, prompt engineering, MCP, LangChain and LangGraph. I have used Python in academic projects and AI courses, and understand RAG principles. My bachelor's thesis addressed language identification using neural networks, complementing my practical experience delivering and integrating enterprise software.
+
+Kind regards,
+Martin Hájek
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
