@@ -1,0 +1,11 @@
+Dobrý den,
+
+reaguji na nabídku pozice .NET Developer SENIOR ve společnosti CENDIS.
+V KAMAX vyvíjím interní aplikace v C#/.NET s Microsoft SQL Serverem a podílím se na integracích s podnikovými a výrobními systémy.
+Mezi mé znalosti patří ASP.NET Core, návrh REST API, Entity Framework Core a OpenAPI/Swagger.
+Mám také zkušenosti s GitLab CI/CD a nasazováním aplikací přes IIS a Docker.
+Samostatně vedu vlastní vývojové projekty a spolupracuji s IT týmy v Německu, takže mohu nabídnout zkušenost od analýzy požadavků a návrhu řešení po jeho nasazení.
+
+S pozdravem
+Martin Hájek
+LinkedIn: https://www.linkedin.com/in/hajek-martin/
